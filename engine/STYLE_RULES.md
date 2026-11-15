@@ -89,3 +89,16 @@ Voice / intonation (ElevenLabs v4, natural, not announcer):
   technique [confident]; CTA [warm] or [calm]. Never [excited] on money lines (sounds like a scam).
 - Emphasis by word choice and position (end of sentence), not ALL CAPS in the script.
 - Dialogues: the customer sounds real (hesitant, skeptical), the closer calm and slow; nobody "pitches".
+
+
+## Winning pattern (owner, 15 Nov): the MYTH clip
+Best clip so far (views + likes): "Rich people don't have jobs? Wrong. They all have ONE job they never quit: selling."
+Why the owner thinks it worked, and what every MYTH clip must do:
+1. Open with a belief about rich/successful people, then break it in the next breath ("...? Wrong.").
+2. Give the power back: "you already do this", "you can too". Never envy or attack the rich, never shame the viewer.
+3. Break the fourth wall once: point at the viewer's present moment ("like you're watching this clip right now, someone sold you on it").
+4. Say how: one concrete step from the course the viewer can use today.
+5. Close on the core line: everything is a sale / never quit selling. Then "Take the free sales test. Link in bio."
+Daily mix is now: 2 dialogue + 1 MYTH (solo render, voice Adam) + 1 WHAT IF. When no unused `myth` topic is left, write
+new ones in this pattern; use a plain `solo` topic only as a fallback. Cover = the myth, 3-7 words, kicker SALES MASTER.
+No income promises, no real people's names, no invented statistics.

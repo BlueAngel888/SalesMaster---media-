@@ -1,6 +1,6 @@
 # Daily automated run – Sales Master clips
 
-Goal of each run: make **4 clips** (2 dialogue + 1 solo + 1 WHAT IF), publish them through Buffer at the day's best
+Goal of each run: make **4 clips** (2 dialogue + 1 MYTH + 1 WHAT IF), publish them through Buffer at the day's best
 times (America/New_York), and report to the owner in Romanian.
 **Hard cap (owner, 12 Nov): max 4 posts per platform per day, in total. No reposts of old clips.**
 **Every clip gets a built-in cover** on its first ~1.1 s (`--cover "HOOK"`, see step 4); the owner never picks covers. Read `STYLE_RULES.md` first; it wins over
@@ -26,7 +26,7 @@ this run's commit and ignore it. Never schedule old clips again unless the owner
 ## 1. Pick topics
 If `engine/scripts/day{NN}_pending.json` exists for the current day (left by a blocked run), reuse those scripts
 instead of writing new ones, then delete the file in the same commit as the finished clips.
-From `engine/topics.json` take the first 2 unused `dialog`, the first unused `solo` and the first unused `whatif` topic. If fewer remain,
+From `engine/topics.json` take the first 2 unused `dialog`, the first unused `myth` (fallback: first unused `solo`) and the first unused `whatif` topic. MYTH clips follow 'Winning pattern' in STYLE_RULES.md and render with `autobuild.py solo`. If fewer remain,
 write new ones in the same style from the 24 lesson titles (lessons 1–24, see topics) and append them.
 
 ## 2. Write scripts (English)
@@ -87,7 +87,7 @@ Cover: on TikTok and Instagram video assets set `metadata.thumbnailOffset: 300` 
 YouTube Shorts takes its thumbnail from the video; the cover is in the first frames. Skip any slot already in the past; use the
 next free slot later that day.
 
-Slots (ET), dialogue clips get the 1st and 3rd slot, solo the 2nd, WHAT IF the 4th:
+Slots (ET), dialogue clips get the 1st and 3rd slot, MYTH/solo the 2nd, WHAT IF the 4th:
 
 | Day | TikTok | YouTube Shorts |
 |---|---|---|
