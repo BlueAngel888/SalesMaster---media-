@@ -1,6 +1,6 @@
 {
-  "next_day": 11,
-  "next_clip": 34,
+  "next_day": 12,
+  "next_clip": 38,
   "used_topic_ids": [
     1,
     2,
@@ -25,13 +25,17 @@
     21,
     19,
     22,
-    43
+    43,
+    25,
+    20,
+    26,
+    44
   ],
   "bg_day04_generated": true,
   "notes": "Clips 1-9 done by hand (days 1-3) + Dialog_test_offerloop. Automation starts at Day 4, clip 10.",
   "last_run": {
-    "date": "2026-11-14",
-    "covers_date": "2026-11-14",
-    "result": "done: Day10 clip30 doityourself (topic 21, dialog), clip31 sevenhours (topic 19, solo), clip32 canyoustart (topic 22, dialog), clip33 whatif_raise (topic 43, whatif). Buffer TikTok: 15:07, 16:07, 17:07, 20:47. Instagram: 20:07, 21:07, 22:07, 22:43. YouTube: 14:07, 15:13, 16:07, 16:52 (all 12 accepted by Buffer)."
+    "date": "2026-11-15",
+    "covers_date": "2026-11-15",
+    "result": "done (NOT scheduled): Day11 clip34 discount (topic 25, dialog), clip35 noshows (topic 20, solo), clip36 tirekicker (topic 26, dialog), clip37 whatif_moneyskill (topic 44, whatif). Buffer connector is now signed in to a different account (contact@legalasistant.com, org 6af875b7bfa2116d7ef3c839, channels legalasistant) and org 6aebe3cacd3a1b8f70a4d89b returns 403, so nothing was scheduled; owner to post by hand or reconnect Buffer."
   }
 }
