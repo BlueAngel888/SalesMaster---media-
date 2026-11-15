@@ -36,6 +36,6 @@
   "last_run": {
     "date": "2026-11-15",
     "covers_date": "2026-11-15",
-    "result": "done (NOT scheduled): Day11 clip34 discount (topic 25, dialog), clip35 noshows (topic 20, solo), clip36 tirekicker (topic 26, dialog), clip37 whatif_moneyskill (topic 44, whatif). Buffer connector is now signed in to a different account (contact@legalasistant.com, org 6af875b7bfa2116d7ef3c839, channels legalasistant) and org 6aebe3cacd3a1b8f70a4d89b returns 403, so nothing was scheduled; owner to post by hand or reconnect Buffer."
+    "result": "done: Day11 clips 34-37 scheduled by hand on 15 Nov for TikTok (09:07, 12:07, 13:07, 19:47 ET) and YouTube (17:07, 18:13, 19:07, 19:52 ET) after Buffer was reconnected to salesmaster898. Instagram NOT scheduled: channel disconnected in Buffer (needs Refresh by owner); Day10 clips 30-33 also failed on Instagram."
   }
 }
