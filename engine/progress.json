@@ -1,6 +1,6 @@
 {
-  "next_day": 12,
-  "next_clip": 38,
+  "next_day": 13,
+  "next_clip": 42,
   "used_topic_ids": [
     1,
     2,
@@ -29,13 +29,17 @@
     25,
     20,
     26,
-    44
+    44,
+    29,
+    30,
+    53,
+    45
   ],
   "bg_day04_generated": true,
   "notes": "Clips 1-9 done by hand (days 1-3) + Dialog_test_offerloop. Automation starts at Day 4, clip 10.",
   "last_run": {
-    "date": "2026-11-15",
-    "covers_date": "2026-11-15",
-    "result": "done: Day11 clips 34-37 scheduled by hand on 15 Nov for TikTok (09:07, 12:07, 13:07, 19:47 ET) and YouTube (17:07, 18:13, 19:07, 19:52 ET) after Buffer was reconnected to salesmaster898. Instagram NOT scheduled: channel disconnected in Buffer (needs Refresh by owner); Day10 clips 30-33 also failed on Instagram."
+    "date": "2026-11-16",
+    "covers_date": "2026-11-16",
+    "result": "done: Day12 clips 38-41 (burnedbefore, downsell, myth_gotlucky, whatif_sellweekend) scheduled in Buffer on TikTok (08:07, 11:13, 13:07, 21:47 ET) and YouTube (11:23, 12:37, 18:23, 20:37 ET). Instagram NOT scheduled: channel still disconnected in Buffer (needs Refresh by owner)."
   }
 }
