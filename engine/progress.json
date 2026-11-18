@@ -1,6 +1,6 @@
 {
-  "next_day": 14,
-  "next_clip": 46,
+  "next_day": 15,
+  "next_clip": 50,
   "used_topic_ids": [
     1,
     2,
@@ -37,13 +37,17 @@
     33,
     34,
     54,
-    46
+    46,
+    37,
+    38,
+    55,
+    47
   ],
   "bg_day04_generated": true,
   "notes": "Clips 1-9 done by hand (days 1-3) + Dialog_test_offerloop. Automation starts at Day 4, clip 10.",
   "last_run": {
-    "date": "2026-11-17",
-    "covers_date": "2026-11-17",
-    "result": "done: Day13 clips 42-45 (sameboat, setframe, myth_needmoney, whatif_firstoffer) scheduled in Buffer on TikTok (06:07, 07:13, 20:47, 22:07 ET) and YouTube (11:07, 11:52, 19:13, 20:37 ET). Instagram NOT scheduled: channel still disconnected in Buffer (needs Refresh by owner)."
+    "date": "2026-11-18",
+    "covers_date": "2026-11-18",
+    "result": "done: Day14 clips 46-49 (notrighttime, exactly, myth_workharder, whatif_sellresult) scheduled in Buffer on TikTok (06:07, 20:13, 21:07, 22:07 ET) and YouTube (12:07, 13:37, 19:13, 20:37 ET). Instagram NOT scheduled: channel still disconnected in Buffer (needs Refresh by owner)."
   }
 }
