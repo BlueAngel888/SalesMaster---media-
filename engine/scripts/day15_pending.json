@@ -1,0 +1,111 @@
+{
+  "day": 15,
+  "covers_date": "2026-11-19",
+  "note": "Blocked run 19 Nov: ElevenLabs connector needs reconnect. Reuse these scripts next run.",
+  "clips": [
+    {
+      "clip": 50,
+      "format": "dialog",
+      "topic_id": 63,
+      "name": "Day15_clip50_cheaper",
+      "cover": "FOUND IT CHEAPER? SAY THIS.",
+      "lines": [
+        [
+          "CUSTOMER",
+          "[hesitant] Honestly... I found it cheaper somewhere else."
+        ],
+        [
+          "CLOSER",
+          "[calm] Could be. What did they include for that price?"
+        ],
+        [
+          "CUSTOMER",
+          "Um... I'm not sure. The basic package, I think."
+        ],
+        [
+          "CLOSER",
+          "And if the basic package doesn't fix the problem... what does that cost you?"
+        ],
+        [
+          "CUSTOMER",
+          "[unsure] I'd be paying twice."
+        ],
+        [
+          "CLOSER",
+          "So let's compare what you get. Not just the number."
+        ],
+        [
+          "LESSON",
+          "[confident] \"Cheaper somewhere else\" isn't a no. It's a comparison. Argue the price and you lose the deal. So ask what they include... then compare results, not numbers. Take the free sales test. Link in bio."
+        ]
+      ],
+      "keywords": [
+        "CHEAPER",
+        "INCLUDE",
+        "COMPARISON",
+        "RESULTS"
+      ]
+    },
+    {
+      "clip": 51,
+      "format": "dialog",
+      "topic_id": 64,
+      "name": "Day15_clip51_justlooking",
+      "cover": "\"JUST LOOKING\" IS A BUYER",
+      "lines": [
+        [
+          "CUSTOMER",
+          "[hesitant] I'm just looking, thanks."
+        ],
+        [
+          "CLOSER",
+          "[calm] Sure. What made you start looking today?"
+        ],
+        [
+          "CUSTOMER",
+          "Well... my car's getting old. Repairs every month."
+        ],
+        [
+          "CLOSER",
+          "What's that costing you?"
+        ],
+        [
+          "CUSTOMER",
+          "[unsure] More than I'd like to admit."
+        ],
+        [
+          "CLOSER",
+          "Then let's see if fixing that makes sense. No pressure."
+        ],
+        [
+          "LESSON",
+          "[confident] \"Just looking\" means \"don't push me.\" So don't. Ask one question: what made you start looking today? Behind it there's always a reason... and the reason is the sale. Take the free sales test. Link in bio."
+        ]
+      ],
+      "keywords": [
+        "LOOKING",
+        "TODAY",
+        "REASON",
+        "SALE"
+      ]
+    },
+    {
+      "clip": 52,
+      "format": "myth",
+      "topic_id": 56,
+      "name": "Day15_clip52_myth_pushy",
+      "cover": "SELLING IS FOR PUSHY PEOPLE?",
+      "kicker": "SALES MASTER",
+      "text": "[serious] Selling is for pushy people? ... Wrong. [calm] The best sellers you know barely talk. They ask. They listen. And they get the yes while everyone else is still pitching. [confident] And you already do this. Right now, you're watching this clip because someone asked you a question in the first second. So here's how. In your next conversation, ask one thing: what's the hardest part about this for you? Then stay quiet... and listen. [calm] Pushy people talk. Closers ask. Never quit selling. Take the free sales test. Link in bio."
+    },
+    {
+      "clip": 53,
+      "format": "whatif",
+      "topic_id": 48,
+      "name": "Day15_clip53_whatif_everythingsale",
+      "cover": "EVERYTHING IS A SALE?",
+      "kicker": "WHAT IF...",
+      "text": "[curious] What if everything is a sale? ... [calm] Your job interview. Your rent. Your raise. Even a first date. Every one of them ends with a yes... or a no. [confident] Most people walk in hoping. No plan. That's why the yes goes to someone else. Here's the skill behind all of it. Before you ask for anything, ask them one question: what matters most to you here? Then answer that. Not what you wanted to say. [calm] Results depend on the work. But the skill is learnable. Take the free sales test. Link in bio."
+    }
+  ]
+}
