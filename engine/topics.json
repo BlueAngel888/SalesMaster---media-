@@ -404,5 +404,17 @@
     "lesson": 10,
     "format": "dialog",
     "topic": "'I'm just looking' -> 'Sure. What made you start looking today?' -> the reason behind the visit is the sale."
+  },
+  {
+    "id": 65,
+    "lesson": 23,
+    "format": "dialog",
+    "topic": "'I have to check my budget' -> 'If the budget works, is this what you want?' -> separate want from afford; the real objection (fear) appears."
+  },
+  {
+    "id": 66,
+    "lesson": 18,
+    "format": "dialog",
+    "topic": "'I'm talking to two other companies' -> 'Good, compare. How will you decide?' -> help the customer set the decision rules instead of attacking the competitor."
   }
 ]
