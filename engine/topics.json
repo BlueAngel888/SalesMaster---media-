@@ -416,5 +416,17 @@
     "lesson": 18,
     "format": "dialog",
     "topic": "'I'm talking to two other companies' -> 'Good, compare. How will you decide?' -> help the customer set the decision rules instead of attacking the competitor."
+  },
+  {
+    "id": 67,
+    "lesson": 21,
+    "format": "dialog",
+    "topic": "'It's too expensive' -> 'Compared to what?' -> ask what the problem costs every month; price vs pain, not price vs zero."
+  },
+  {
+    "id": 68,
+    "lesson": 19,
+    "format": "dialog",
+    "topic": "'Can you guarantee it works?' -> 'No, nobody honest can. What would you need to feel safe?' -> show exactly that; honesty beats overpromising."
   }
 ]
