@@ -428,5 +428,17 @@
     "lesson": 19,
     "format": "dialog",
     "topic": "'Can you guarantee it works?' -> 'No, nobody honest can. What would you need to feel safe?' -> show exactly that; honesty beats overpromising."
+  },
+  {
+    "id": 69,
+    "lesson": 18,
+    "format": "dialog",
+    "topic": "'We already work with someone' -> 'Good. If you could change one thing about them, what would it be?' -> never attack the competitor; the gap between fine and great is the sale."
+  },
+  {
+    "id": 70,
+    "lesson": 9,
+    "format": "dialog",
+    "topic": "Cold call 'I'm not interested' -> 'Fair. Is it the timing, or did you already solve this?' -> a reflex, not a decision; split timing from need."
   }
 ]
