@@ -440,5 +440,19 @@
     "lesson": 9,
     "format": "dialog",
     "topic": "Cold call 'I'm not interested' -> 'Fair. Is it the timing, or did you already solve this?' -> a reflex, not a decision; split timing from need."
+  },
+  {
+    "id": 71,
+    "lesson": 16,
+    "format": "dialog",
+    "topic": "'I don't have time for this' -> 'Fair. Then I'll keep it to two minutes.' -> 'What's eating most of your time?' -> the time problem is the sale. Shrink the ask, don't talk faster.",
+    "cover": "NO TIME? SAY THIS."
+  },
+  {
+    "id": 72,
+    "lesson": 17,
+    "format": "dialog",
+    "topic": "'I'm not the one who decides' -> 'What will your boss ask you first?' -> prepare the answers together; the buyer becomes your salesperson inside the room.",
+    "cover": "NOT THE DECISION MAKER?"
   }
 ]

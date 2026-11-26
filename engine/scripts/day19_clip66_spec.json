@@ -1,0 +1,632 @@
+{
+"lines": [
+[
+"CUSTOMER",
+"[hesitant] Look, I really don't have time for this."
+],
+[
+"CLOSER",
+"[calm] Fair. Then I'll keep it to two minutes. Okay?"
+],
+[
+"CUSTOMER",
+"Two minutes. Go."
+],
+[
+"CLOSER",
+"What's eating most of your time right now?"
+],
+[
+"CUSTOMER",
+"[unsure] Honestly... chasing clients who never pay on time."
+],
+[
+"CLOSER",
+"So time is the real problem. That's exactly what we fix."
+],
+[
+"LESSON",
+"[confident] \"I don't have time\" isn't a no. It's a test. Don't talk faster. Shrink the ask... two minutes. Then ask what's eating their time. The busiest people usually have the biggest problem. And that problem... is your sale. [calm] Take the free sales test. Link in bio."
+]
+],
+"keywords": [
+"TIME",
+"MINUTES",
+"TEST",
+"PROBLEM",
+"SALE",
+"SHRINK"
+],
+"customer_words": [
+{
+"text": "[hesitant]",
+"type": "word",
+"start": 0.0,
+"end": 0.133
+},
+{
+"text": "Look,",
+"type": "word",
+"start": 0.16,
+"end": 0.6
+},
+{
+"text": "I",
+"type": "word",
+"start": 0.8,
+"end": 1.04
+},
+{
+"text": "really",
+"type": "word",
+"start": 1.12,
+"end": 1.36
+},
+{
+"text": "don't",
+"type": "word",
+"start": 1.4,
+"end": 1.52
+},
+{
+"text": "have",
+"type": "word",
+"start": 1.6,
+"end": 1.68
+},
+{
+"text": "time",
+"type": "word",
+"start": 1.8,
+"end": 1.92
+},
+{
+"text": "for",
+"type": "word",
+"start": 2.0,
+"end": 2.08
+},
+{
+"text": "this.",
+"type": "word",
+"start": 2.24,
+"end": 2.6
+},
+{
+"text": "Two",
+"type": "word",
+"start": 2.8,
+"end": 2.88
+},
+{
+"text": "minutes.",
+"type": "word",
+"start": 2.96,
+"end": 3.48
+},
+{
+"text": "Go.",
+"type": "word",
+"start": 3.6,
+"end": 4.08
+},
+{
+"text": "[unsure]",
+"type": "word",
+"start": 4.32,
+"end": 4.384
+},
+{
+"text": "Honestly...",
+"type": "word",
+"start": 4.4,
+"end": 5.52
+},
+{
+"text": "chasing",
+"type": "word",
+"start": 5.6,
+"end": 5.92
+},
+{
+"text": "clients",
+"type": "word",
+"start": 6.0,
+"end": 6.4
+},
+{
+"text": "who",
+"type": "word",
+"start": 6.52,
+"end": 6.64
+},
+{
+"text": "never",
+"type": "word",
+"start": 6.8,
+"end": 6.96
+},
+{
+"text": "pay",
+"type": "word",
+"start": 7.04,
+"end": 7.12
+},
+{
+"text": "on",
+"type": "word",
+"start": 7.2,
+"end": 7.36
+},
+{
+"text": "time.",
+"type": "word",
+"start": 7.56,
+"end": 8.08
+}
+],
+"closer_words": [
+{
+"text": "[calm]",
+"type": "word",
+"start": 0.0,
+"end": 0.133
+},
+{
+"text": "Fair.",
+"type": "word",
+"start": 0.16,
+"end": 0.56
+},
+{
+"text": "Then",
+"type": "word",
+"start": 1.04,
+"end": 1.12
+},
+{
+"text": "I'll",
+"type": "word",
+"start": 1.16,
+"end": 1.28
+},
+{
+"text": "keep",
+"type": "word",
+"start": 1.36,
+"end": 1.44
+},
+{
+"text": "it",
+"type": "word",
+"start": 1.48,
+"end": 1.52
+},
+{
+"text": "to",
+"type": "word",
+"start": 1.6,
+"end": 1.68
+},
+{
+"text": "two",
+"type": "word",
+"start": 1.76,
+"end": 1.84
+},
+{
+"text": "minutes.",
+"type": "word",
+"start": 1.92,
+"end": 2.44
+},
+{
+"text": "Okay?",
+"type": "word",
+"start": 2.56,
+"end": 3.2
+},
+{
+"text": "What's",
+"type": "word",
+"start": 3.52,
+"end": 3.72
+},
+{
+"text": "eating",
+"type": "word",
+"start": 3.76,
+"end": 3.92
+},
+{
+"text": "most",
+"type": "word",
+"start": 4.0,
+"end": 4.16
+},
+{
+"text": "of",
+"type": "word",
+"start": 4.24,
+"end": 4.28
+},
+{
+"text": "your",
+"type": "word",
+"start": 4.32,
+"end": 4.4
+},
+{
+"text": "time",
+"type": "word",
+"start": 4.48,
+"end": 4.72
+},
+{
+"text": "right",
+"type": "word",
+"start": 4.8,
+"end": 4.88
+},
+{
+"text": "now?",
+"type": "word",
+"start": 4.96,
+"end": 5.2
+},
+{
+"text": "So",
+"type": "word",
+"start": 5.92,
+"end": 6.08
+},
+{
+"text": "time",
+"type": "word",
+"start": 6.16,
+"end": 6.56
+},
+{
+"text": "is",
+"type": "word",
+"start": 6.64,
+"end": 6.72
+},
+{
+"text": "the",
+"type": "word",
+"start": 6.8,
+"end": 6.88
+},
+{
+"text": "real",
+"type": "word",
+"start": 6.96,
+"end": 7.2
+},
+{
+"text": "problem.",
+"type": "word",
+"start": 7.28,
+"end": 7.76
+},
+{
+"text": "That's",
+"type": "word",
+"start": 8.16,
+"end": 8.32
+},
+{
+"text": "exactly",
+"type": "word",
+"start": 8.48,
+"end": 8.96
+},
+{
+"text": "what",
+"type": "word",
+"start": 9.04,
+"end": 9.12
+},
+{
+"text": "we",
+"type": "word",
+"start": 9.2,
+"end": 9.28
+},
+{
+"text": "fix.",
+"type": "word",
+"start": 9.36,
+"end": 9.76
+},
+{
+"text": "[confident]",
+"type": "word",
+"start": 10.16,
+"end": 10.213
+},
+{
+"text": "\"I",
+"type": "word",
+"start": 10.227,
+"end": 10.24
+},
+{
+"text": "don't",
+"type": "word",
+"start": 10.32,
+"end": 10.44
+},
+{
+"text": "have",
+"type": "word",
+"start": 10.48,
+"end": 10.64
+},
+{
+"text": "time\"",
+"type": "word",
+"start": 10.72,
+"end": 11.28
+},
+{
+"text": "isn't",
+"type": "word",
+"start": 11.36,
+"end": 11.6
+},
+{
+"text": "a",
+"type": "word",
+"start": 11.68,
+"end": 11.76
+},
+{
+"text": "no.",
+"type": "word",
+"start": 11.92,
+"end": 12.32
+},
+{
+"text": "It's",
+"type": "word",
+"start": 12.64,
+"end": 12.747
+},
+{
+"text": "a",
+"type": "word",
+"start": 12.773,
+"end": 12.8
+},
+{
+"text": "test.",
+"type": "word",
+"start": 12.88,
+"end": 13.6
+},
+{
+"text": "Don't",
+"type": "word",
+"start": 13.84,
+"end": 14.0
+},
+{
+"text": "talk",
+"type": "word",
+"start": 14.08,
+"end": 14.32
+},
+{
+"text": "faster.",
+"type": "word",
+"start": 14.4,
+"end": 14.88
+},
+{
+"text": "Shrink",
+"type": "word",
+"start": 15.28,
+"end": 15.6
+},
+{
+"text": "the",
+"type": "word",
+"start": 15.68,
+"end": 15.76
+},
+{
+"text": "ask...",
+"type": "word",
+"start": 15.84,
+"end": 16.56
+},
+{
+"text": "two",
+"type": "word",
+"start": 16.64,
+"end": 16.72
+},
+{
+"text": "minutes.",
+"type": "word",
+"start": 16.8,
+"end": 17.36
+},
+{
+"text": "Then",
+"type": "word",
+"start": 17.6,
+"end": 17.76
+},
+{
+"text": "ask",
+"type": "word",
+"start": 17.84,
+"end": 18.16
+},
+{
+"text": "what's",
+"type": "word",
+"start": 18.32,
+"end": 18.56
+},
+{
+"text": "eating",
+"type": "word",
+"start": 18.68,
+"end": 18.8
+},
+{
+"text": "their",
+"type": "word",
+"start": 18.88,
+"end": 19.04
+},
+{
+"text": "time.",
+"type": "word",
+"start": 19.24,
+"end": 19.68
+},
+{
+"text": "The",
+"type": "word",
+"start": 19.92,
+"end": 20.0
+},
+{
+"text": "busiest",
+"type": "word",
+"start": 20.08,
+"end": 20.48
+},
+{
+"text": "people",
+"type": "word",
+"start": 20.56,
+"end": 20.8
+},
+{
+"text": "usually",
+"type": "word",
+"start": 20.96,
+"end": 21.36
+},
+{
+"text": "have",
+"type": "word",
+"start": 21.44,
+"end": 21.6
+},
+{
+"text": "the",
+"type": "word",
+"start": 21.64,
+"end": 21.68
+},
+{
+"text": "biggest",
+"type": "word",
+"start": 21.84,
+"end": 22.08
+},
+{
+"text": "problem.",
+"type": "word",
+"start": 22.24,
+"end": 22.8
+},
+{
+"text": "And",
+"type": "word",
+"start": 22.96,
+"end": 23.12
+},
+{
+"text": "that",
+"type": "word",
+"start": 23.2,
+"end": 23.28
+},
+{
+"text": "problem...",
+"type": "word",
+"start": 23.36,
+"end": 24.16
+},
+{
+"text": "is",
+"type": "word",
+"start": 24.24,
+"end": 24.32
+},
+{
+"text": "your",
+"type": "word",
+"start": 24.4,
+"end": 24.56
+},
+{
+"text": "sale.",
+"type": "word",
+"start": 24.72,
+"end": 25.12
+},
+{
+"text": "[calm]",
+"type": "word",
+"start": 25.52,
+"end": 25.627
+},
+{
+"text": "Take",
+"type": "word",
+"start": 25.653,
+"end": 25.68
+},
+{
+"text": "the",
+"type": "word",
+"start": 25.76,
+"end": 25.8
+},
+{
+"text": "free",
+"type": "word",
+"start": 25.84,
+"end": 26.0
+},
+{
+"text": "sales",
+"type": "word",
+"start": 26.08,
+"end": 26.4
+},
+{
+"text": "test.",
+"type": "word",
+"start": 26.48,
+"end": 27.0
+},
+{
+"text": "Link",
+"type": "word",
+"start": 27.2,
+"end": 27.36
+},
+{
+"text": "in",
+"type": "word",
+"start": 27.44,
+"end": 27.52
+},
+{
+"text": "bio.",
+"type": "word",
+"start": 27.72,
+"end": 28.24
+}
+]
+}
