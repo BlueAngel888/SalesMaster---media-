@@ -1,0 +1,621 @@
+{
+ "lines": [
+  [
+   "CUSTOMER",
+   "[unsure] So... what makes you different from everyone else?"
+  ],
+  [
+   "CLOSER",
+   "[calm] Honestly? For some people, nothing. What matters most to you?"
+  ],
+  [
+   "CUSTOMER",
+   "[hesitant] Um... I need someone who actually picks up the phone."
+  ],
+  [
+   "CLOSER",
+   "Then let me show you exactly how we handle calls. You decide if it's different."
+  ],
+  [
+   "CUSTOMER",
+   "Okay. Show me."
+  ],
+  [
+   "LESSON",
+   "[confident] \"What makes you different?\" is a trap... if you answer with a list. Every competitor has a list. Turn it around. Ask what matters most to them. Then show only that. They define \"different\"... and you prove it. [calm] Take the free sales test. Link in bio."
+  ]
+ ],
+ "keywords": [
+  "DIFFERENT",
+  "TRAP",
+  "LIST",
+  "MATTERS",
+  "PROVE"
+ ],
+ "customer_words": [
+  {
+   "text": "[unsure]",
+   "type": "word",
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "text": "So...",
+   "type": "word",
+   "start": 0.24,
+   "end": 1.12
+  },
+  {
+   "text": "what",
+   "type": "word",
+   "start": 1.28,
+   "end": 1.44
+  },
+  {
+   "text": "makes",
+   "type": "word",
+   "start": 1.52,
+   "end": 1.76
+  },
+  {
+   "text": "you",
+   "type": "word",
+   "start": 1.88,
+   "end": 2.0
+  },
+  {
+   "text": "different",
+   "type": "word",
+   "start": 2.2,
+   "end": 2.4
+  },
+  {
+   "text": "from",
+   "type": "word",
+   "start": 2.48,
+   "end": 2.64
+  },
+  {
+   "text": "everyone",
+   "type": "word",
+   "start": 2.8,
+   "end": 2.96
+  },
+  {
+   "text": "else?",
+   "type": "word",
+   "start": 3.04,
+   "end": 3.64
+  },
+  {
+   "text": "[hesitant]",
+   "type": "word",
+   "start": 3.84,
+   "end": 3.968
+  },
+  {
+   "text": "Um...",
+   "type": "word",
+   "start": 4.0,
+   "end": 4.8
+  },
+  {
+   "text": "I",
+   "type": "word",
+   "start": 5.12,
+   "end": 5.2
+  },
+  {
+   "text": "need",
+   "type": "word",
+   "start": 5.28,
+   "end": 5.44
+  },
+  {
+   "text": "someone",
+   "type": "word",
+   "start": 5.52,
+   "end": 5.76
+  },
+  {
+   "text": "who",
+   "type": "word",
+   "start": 5.88,
+   "end": 6.0
+  },
+  {
+   "text": "actually",
+   "type": "word",
+   "start": 6.16,
+   "end": 6.56
+  },
+  {
+   "text": "picks",
+   "type": "word",
+   "start": 6.613,
+   "end": 6.72
+  },
+  {
+   "text": "up",
+   "type": "word",
+   "start": 6.8,
+   "end": 6.88
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 6.96,
+   "end": 7.04
+  },
+  {
+   "text": "phone.",
+   "type": "word",
+   "start": 7.24,
+   "end": 7.72
+  },
+  {
+   "text": "Okay.",
+   "type": "word",
+   "start": 8.0,
+   "end": 8.52
+  },
+  {
+   "text": "Show",
+   "type": "word",
+   "start": 8.72,
+   "end": 8.88
+  },
+  {
+   "text": "me.",
+   "type": "word",
+   "start": 8.96,
+   "end": 9.44
+  }
+ ],
+ "closer_words": [
+  {
+   "text": "[calm]",
+   "type": "word",
+   "start": 0.0,
+   "end": 0.133
+  },
+  {
+   "text": "Honestly?",
+   "type": "word",
+   "start": 0.16,
+   "end": 0.72
+  },
+  {
+   "text": "For",
+   "type": "word",
+   "start": 1.2,
+   "end": 1.28
+  },
+  {
+   "text": "some",
+   "type": "word",
+   "start": 1.36,
+   "end": 1.52
+  },
+  {
+   "text": "people,",
+   "type": "word",
+   "start": 1.6,
+   "end": 2.0
+  },
+  {
+   "text": "nothing.",
+   "type": "word",
+   "start": 2.32,
+   "end": 3.04
+  },
+  {
+   "text": "What",
+   "type": "word",
+   "start": 3.36,
+   "end": 3.52
+  },
+  {
+   "text": "matters",
+   "type": "word",
+   "start": 3.6,
+   "end": 3.84
+  },
+  {
+   "text": "most",
+   "type": "word",
+   "start": 3.92,
+   "end": 4.16
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 4.24,
+   "end": 4.32
+  },
+  {
+   "text": "you?",
+   "type": "word",
+   "start": 4.4,
+   "end": 4.56
+  },
+  {
+   "text": "Then",
+   "type": "word",
+   "start": 5.12,
+   "end": 5.2
+  },
+  {
+   "text": "let",
+   "type": "word",
+   "start": 5.28,
+   "end": 5.36
+  },
+  {
+   "text": "me",
+   "type": "word",
+   "start": 5.4,
+   "end": 5.44
+  },
+  {
+   "text": "show",
+   "type": "word",
+   "start": 5.52,
+   "end": 5.68
+  },
+  {
+   "text": "you",
+   "type": "word",
+   "start": 5.76,
+   "end": 5.84
+  },
+  {
+   "text": "exactly",
+   "type": "word",
+   "start": 6.0,
+   "end": 6.48
+  },
+  {
+   "text": "how",
+   "type": "word",
+   "start": 6.56,
+   "end": 6.64
+  },
+  {
+   "text": "we",
+   "type": "word",
+   "start": 6.72,
+   "end": 6.8
+  },
+  {
+   "text": "handle",
+   "type": "word",
+   "start": 6.88,
+   "end": 7.12
+  },
+  {
+   "text": "calls.",
+   "type": "word",
+   "start": 7.2,
+   "end": 7.84
+  },
+  {
+   "text": "You",
+   "type": "word",
+   "start": 8.08,
+   "end": 8.16
+  },
+  {
+   "text": "decide",
+   "type": "word",
+   "start": 8.24,
+   "end": 8.56
+  },
+  {
+   "text": "if",
+   "type": "word",
+   "start": 8.6,
+   "end": 8.64
+  },
+  {
+   "text": "it's",
+   "type": "word",
+   "start": 8.72,
+   "end": 8.84
+  },
+  {
+   "text": "different.",
+   "type": "word",
+   "start": 8.88,
+   "end": 9.28
+  },
+  {
+   "text": "[confident]",
+   "type": "word",
+   "start": 9.84,
+   "end": 9.947
+  },
+  {
+   "text": "\"What",
+   "type": "word",
+   "start": 9.973,
+   "end": 10.0
+  },
+  {
+   "text": "makes",
+   "type": "word",
+   "start": 10.08,
+   "end": 10.32
+  },
+  {
+   "text": "you",
+   "type": "word",
+   "start": 10.36,
+   "end": 10.4
+  },
+  {
+   "text": "different?\"",
+   "type": "word",
+   "start": 10.56,
+   "end": 11.12
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 11.28,
+   "end": 11.36
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 11.4,
+   "end": 11.44
+  },
+  {
+   "text": "trap...",
+   "type": "word",
+   "start": 11.6,
+   "end": 12.32
+  },
+  {
+   "text": "if",
+   "type": "word",
+   "start": 12.44,
+   "end": 12.56
+  },
+  {
+   "text": "you",
+   "type": "word",
+   "start": 12.64,
+   "end": 12.72
+  },
+  {
+   "text": "answer",
+   "type": "word",
+   "start": 12.8,
+   "end": 13.04
+  },
+  {
+   "text": "with",
+   "type": "word",
+   "start": 13.12,
+   "end": 13.2
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 13.24,
+   "end": 13.28
+  },
+  {
+   "text": "list.",
+   "type": "word",
+   "start": 13.36,
+   "end": 13.76
+  },
+  {
+   "text": "Every",
+   "type": "word",
+   "start": 14.24,
+   "end": 14.48
+  },
+  {
+   "text": "competitor",
+   "type": "word",
+   "start": 14.56,
+   "end": 15.04
+  },
+  {
+   "text": "has",
+   "type": "word",
+   "start": 15.12,
+   "end": 15.28
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 15.32,
+   "end": 15.36
+  },
+  {
+   "text": "list.",
+   "type": "word",
+   "start": 15.44,
+   "end": 15.96
+  },
+  {
+   "text": "Turn",
+   "type": "word",
+   "start": 16.16,
+   "end": 16.32
+  },
+  {
+   "text": "it",
+   "type": "word",
+   "start": 16.36,
+   "end": 16.4
+  },
+  {
+   "text": "around.",
+   "type": "word",
+   "start": 16.48,
+   "end": 16.96
+  },
+  {
+   "text": "Ask",
+   "type": "word",
+   "start": 17.36,
+   "end": 17.6
+  },
+  {
+   "text": "what",
+   "type": "word",
+   "start": 17.68,
+   "end": 17.76
+  },
+  {
+   "text": "matters",
+   "type": "word",
+   "start": 17.84,
+   "end": 18.16
+  },
+  {
+   "text": "most",
+   "type": "word",
+   "start": 18.32,
+   "end": 18.56
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 18.64,
+   "end": 18.72
+  },
+  {
+   "text": "them.",
+   "type": "word",
+   "start": 18.84,
+   "end": 19.04
+  },
+  {
+   "text": "Then",
+   "type": "word",
+   "start": 19.36,
+   "end": 19.6
+  },
+  {
+   "text": "show",
+   "type": "word",
+   "start": 19.84,
+   "end": 20.08
+  },
+  {
+   "text": "only",
+   "type": "word",
+   "start": 20.24,
+   "end": 20.56
+  },
+  {
+   "text": "that.",
+   "type": "word",
+   "start": 20.64,
+   "end": 21.2
+  },
+  {
+   "text": "They",
+   "type": "word",
+   "start": 21.44,
+   "end": 21.52
+  },
+  {
+   "text": "define",
+   "type": "word",
+   "start": 21.6,
+   "end": 22.08
+  },
+  {
+   "text": "\"different\"...",
+   "type": "word",
+   "start": 22.24,
+   "end": 23.04
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 23.08,
+   "end": 23.12
+  },
+  {
+   "text": "you",
+   "type": "word",
+   "start": 23.28,
+   "end": 23.36
+  },
+  {
+   "text": "prove",
+   "type": "word",
+   "start": 23.44,
+   "end": 23.68
+  },
+  {
+   "text": "it.",
+   "type": "word",
+   "start": 23.76,
+   "end": 24.2
+  },
+  {
+   "text": "[calm]",
+   "type": "word",
+   "start": 24.48,
+   "end": 24.544
+  },
+  {
+   "text": "Take",
+   "type": "word",
+   "start": 24.56,
+   "end": 24.72
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 24.76,
+   "end": 24.8
+  },
+  {
+   "text": "free",
+   "type": "word",
+   "start": 24.88,
+   "end": 25.04
+  },
+  {
+   "text": "sales",
+   "type": "word",
+   "start": 25.12,
+   "end": 25.36
+  },
+  {
+   "text": "test.",
+   "type": "word",
+   "start": 25.44,
+   "end": 25.84
+  },
+  {
+   "text": "Link",
+   "type": "word",
+   "start": 26.16,
+   "end": 26.32
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 26.4,
+   "end": 26.48
+  },
+  {
+   "text": "bio.",
+   "type": "word",
+   "start": 26.68,
+   "end": 27.2
+  }
+ ]
+}

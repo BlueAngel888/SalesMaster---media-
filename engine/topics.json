@@ -454,5 +454,26 @@
     "format": "dialog",
     "topic": "'I'm not the one who decides' -> 'What will your boss ask you first?' -> prepare the answers together; the buyer becomes your salesperson inside the room.",
     "cover": "NOT THE DECISION MAKER?"
+  },
+  {
+    "id": 73,
+    "lesson": 13,
+    "format": "dialog",
+    "topic": "'Call me back next week' -> 'Sure. What will you know next week that you don't know today?' -> a soft no; the real objection (budget) comes out and can be solved now.",
+    "cover": "'CALL ME NEXT WEEK'? SAY THIS."
+  },
+  {
+    "id": 74,
+    "lesson": 18,
+    "format": "dialog",
+    "topic": "'What makes you different?' -> 'Honestly? For some people, nothing. What matters most to you?' -> don't answer with a list; let them define different, then show only that.",
+    "cover": "'WHAT MAKES YOU DIFFERENT?'"
+  },
+  {
+    "id": 75,
+    "lesson": null,
+    "format": "whatif",
+    "topic": "What if your rent was a sale? The landlord sells too (empty apartment costs them). Value first, one clear ask, then silence. Results depend on you.",
+    "cover": "YOUR RENT IS A SALE?"
   }
 ]
