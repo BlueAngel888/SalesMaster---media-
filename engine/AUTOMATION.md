@@ -1,8 +1,8 @@
 # Daily automated run – Sales Master clips
 
-Goal of each run: make **4 clips** (2 dialogue + 1 MYTH + 1 WHAT IF), publish them through Buffer at the day's best
+Goal of each run: make **2 clips** (1 dialogue + 1 MYTH; WHAT IF replaces the dialogue every 3rd day), publish them through Buffer at the day's best
 times (America/New_York), and report to the owner in Romanian.
-**Hard cap (owner, 12 Nov): max 4 posts per platform per day, in total. No reposts of old clips.**
+**Hard cap (owner, 27 Nov, replaces the 12 Nov cap of 4): max 2 posts per platform per day, in total. No reposts of old clips. Unposted clips from earlier days (clips 50-73) are posted first, oldest first, before any new clip is made.**
 **Every clip gets a built-in cover** on its first ~1.1 s (`--cover "HOOK"`, see step 4); the owner never picks covers. Read `STYLE_RULES.md` first; it wins over
 anything here. Never promise income. Never use the names eduKiwi, Doru, Pera, Hobby 2 Profit, H2P.
 
