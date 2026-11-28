@@ -1,3 +1,5 @@
+# OWNER RULE 28 Nov 2026 (overrides everything below): NO NEW CLIPS are produced any more. The daily run only POSTS existing clips: 2 per platform per day; first the never-posted clips (51, 53-73), then reposts of older clips (oldest posted first, from Day 10 onward, not posted in the last 14 days). Sections about writing scripts, ElevenLabs and rendering are kept for reference only.
+
 # Daily automated run – Sales Master clips
 
 Goal of each run: make **2 clips** (1 dialogue + 1 MYTH; WHAT IF replaces the dialogue every 3rd day), publish them through Buffer at the day's best
