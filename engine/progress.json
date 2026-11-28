@@ -73,5 +73,10 @@
     "date": "2026-11-27",
     "covers_date": "2026-11-27",
     "result": "done (not scheduled): 4 clips 70-73 rendered + pushed with captions. Buffer connector still signed into baliinvestrealestate (only Bali channels), so nothing was scheduled; owner posts manually or reconnects Buffer to the Sales Master account. No unused dialog/whatif topics left: wrote ids 73-75."
-  }
+  },
+  "posted_clips": [
+    50,
+    52
+  ],
+  "posting_note": "27 Nov 2026: cap is 2 posts/platform/day. Clips 1-49 posted earlier; 50 and 52 posted 27 Nov (TikTok+YouTube). Post the oldest remaining clip (51,53,54...73) next. Instagram channel disconnected in Buffer. Repo must stay PUBLIC for Buffer to read clips."
 }
