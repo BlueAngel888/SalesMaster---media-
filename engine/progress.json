@@ -70,9 +70,9 @@
   "bg_day04_generated": true,
   "notes": "Clips 1-9 done by hand (days 1-3) + Dialog_test_offerloop. Automation starts at Day 4, clip 10.",
   "last_run": {
-    "date": "2026-11-28",
-    "covers_date": "2026-11-28",
-    "result": "posting-only run: Buffer (salesmaster898) queue already full at 10 scheduled posts (free-plan max) through 1 Dec; nothing added. YouTube posts for 29 Nov (51,53) show a past 'daily posting limit' error but are still scheduled. Instagram still disconnected (4 old error posts from 15 Nov). Remaining never-posted: TikTok 59-73 (15), YouTube 57-73 (17)."
+    "date": "2026-11-29",
+    "covers_date": "2026-11-29",
+    "result": "posting-only run: Buffer (salesmaster898) queue still full at 10 scheduled posts (free-plan max) through 1 Dec; nothing added, nothing sent yet today. YouTube 29 Nov posts (51,53) still show the old 'daily posting limit' error but status scheduled. Instagram still disconnected (4 old error posts from 15 Nov). Remaining never-posted: TikTok 59-73 (15), YouTube 57-73 (17)."
   },
   "posted_clips": [
     50,
