@@ -70,9 +70,9 @@
   "bg_day04_generated": true,
   "notes": "Clips 1-9 done by hand (days 1-3) + Dialog_test_offerloop. Automation starts at Day 4, clip 10.",
   "last_run": {
-    "date": "2026-11-30",
-    "covers_date": "2026-11-30",
-    "result": "posting-only run: Buffer was on the wrong account at first; after owner reconnected salesmaster898, added 8 posts (TikTok 60,59,61,62; YouTube 57,54,60,58) for 1-3 Dec. Queue 10/10. Remaining never-posted: TikTok 63-73 (11), YouTube 59,61-73 (14). Instagram still disconnected."
+    "date": "2026-12-01",
+    "covers_date": "2026-12-01",
+    "result": "posting-only run: Buffer OK (salesmaster898). Queue already 10/10 (TikTok 60,58,59,61,62; YouTube 55,57,54,60,58 through 3 Dec), nothing added. No new sends since last run. Remaining never-posted: TikTok 63-73 (11), YouTube 59,61-73 (14). Instagram still disconnected (old Instagram error posts from 15 Nov + YouTube clip54 error from 30 Nov still in Buffer)."
   },
   "posted_clips": {
     "tiktok": [
