@@ -83,28 +83,22 @@
       54,
       55,
       56,
-      57
+      57,
+      58,
+      60
     ],
     "youtube": [
       50,
       51,
       52,
       53,
-      56
+      55,
+      56,
+      57
     ]
   },
-  "posting_note": "30 Nov 2026: cap 2 posts/platform/day. Sent: TikTok 50-57, YouTube 50-53,56 (YouTube clip54 failed 30 Nov with 'daily posting limit', rescheduled 2 Dec). Buffer queue full (10) through 3 Dec, see queued_in_buffer. Next unposted after the queue: TikTok from clip 63, YouTube from clip 59 (then 61+). No new clips are produced; after clip 73 repost older clips (Day10+). Instagram disconnected. Repo must stay PUBLIC.",
+  "posting_note": "2 Dec 2026: cap 2 posts/platform/day. Sent: TikTok 50-58,60; YouTube 50-53,55-57. Buffer queue full (10) through 4 Dec, see queued_in_buffer (2 Dec TikTok 61 is at 22:07 ET). Next unposted after the queue: TikTok from clip 65 (Dec 4 has 1 slot left), YouTube from clip 62 (Dec 4 has 1 slot left). Never-posted left after queue: TikTok 9 (65-73), YouTube 12 (62-73). No new clips are produced; after clip 73 repost older clips (Day10+). Instagram disconnected. Repo must stay PUBLIC.",
   "queued_in_buffer": {
-    "2026-12-01": {
-      "tiktok": [
-        60,
-        58
-      ],
-      "youtube": [
-        55,
-        57
-      ]
-    },
     "2026-12-02": {
       "tiktok": [
         59,
@@ -117,10 +111,20 @@
     },
     "2026-12-03": {
       "tiktok": [
-        62
+        62,
+        63
       ],
       "youtube": [
-        58
+        58,
+        61
+      ]
+    },
+    "2026-12-04": {
+      "tiktok": [
+        64
+      ],
+      "youtube": [
+        59
       ]
     }
   },
