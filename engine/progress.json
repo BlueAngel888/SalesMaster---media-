@@ -85,30 +85,23 @@
       56,
       57,
       58,
-      60
+      59,
+      60,
+      61
     ],
     "youtube": [
       50,
       51,
       52,
       53,
+      54,
       55,
       56,
       57
     ]
   },
-  "posting_note": "2 Dec 2026: cap 2 posts/platform/day. Sent: TikTok 50-58,60; YouTube 50-53,55-57. Buffer queue full (10) through 4 Dec, see queued_in_buffer (2 Dec TikTok 61 is at 22:07 ET). Next unposted after the queue: TikTok from clip 65 (Dec 4 has 1 slot left), YouTube from clip 62 (Dec 4 has 1 slot left). Never-posted left after queue: TikTok 9 (65-73), YouTube 12 (62-73). No new clips are produced; after clip 73 repost older clips (Day10+). Instagram disconnected. Repo must stay PUBLIC.",
+  "posting_note": "3 Dec 2026: cap 2 posts/platform/day. Sent: TikTok 50-61; YouTube 50-57. Buffer queue full (10) through 5 Dec, see queued_in_buffer. YouTube clip 60 had failed on 2 Dec (YouTube daily limit) and was rescheduled to 5 Dec 15:13 ET. YouTube's limit seems counted per UTC day (3 posts in UTC 2 Dec triggered it): keep YouTube at max 2 per UTC day too, so avoid YouTube slots after 19:00 ET when the next day already has 2. TikTok 4 Dec 22:07 ET = clip 65 (WHAT IF). Next unposted after the queue: TikTok from clip 67 (5 Dec has 1 slot left), YouTube from clip 63 (5 Dec full). Never-posted left after queue: TikTok 7 (67-73), YouTube 11 (63-73). No new clips are produced; after clip 73 repost older clips (Day10+). Instagram disconnected. Repo must stay PUBLIC.",
   "queued_in_buffer": {
-    "2026-12-02": {
-      "tiktok": [
-        59,
-        61
-      ],
-      "youtube": [
-        54,
-        60
-      ]
-    },
     "2026-12-03": {
       "tiktok": [
         62,
@@ -121,12 +114,23 @@
     },
     "2026-12-04": {
       "tiktok": [
-        64
+        64,
+        65
       ],
       "youtube": [
         59
       ]
+    },
+    "2026-12-05": {
+      "tiktok": [
+        66
+      ],
+      "youtube": [
+        62,
+        60
+      ]
     }
   },
-  "reposts": []
+  "reposts": [],
+  "last_posting_run": "2026-12-03"
 }
