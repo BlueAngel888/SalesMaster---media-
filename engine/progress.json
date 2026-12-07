@@ -93,7 +93,8 @@
       64,
       65,
       66,
-      67
+      67,
+      68
     ],
     "youtube": [
       50,
@@ -108,21 +109,13 @@
       59,
       60,
       61,
-      62
+      62,
+      63,
+      64
     ]
   },
-  "posting_note": "6 Dec 2026: cap 2 posts/platform/day. Sent: TikTok 50-67; YouTube 50-62. Buffer queue full (10/10) through 8 Dec, see queued_in_buffer. Added today: TikTok 71 (Mon 7 Dec 11:13 ET), TikTok 72 (Tue 8 Dec 06:07 ET), YouTube 66 (Mon 7 Dec 18:23 ET), YouTube 67 (Tue 8 Dec 11:07 ET). YouTube limit is counted per UTC day: keep YouTube max 2 per UTC day (avoid slots after 19:00 ET when the next day already has 2). Next unposted after the queue: TikTok clip 73 (8 Dec has 1 slot left), YouTube from clip 68 (8 Dec has 1 slot left). Never-posted left after queue: TikTok 1 (73), YouTube 6 (68-73). No new clips are produced; after clip 73 repost older clips (Day10+). Instagram disconnected. Repo must stay PUBLIC.",
+  "posting_note": "7 Dec 2026: cap 2 posts/platform/day. Sent: TikTok 50-68; YouTube 50-64. TikTok clip 69 failed on 6 Dec (Buffer 'unknown error'); the same post was rescheduled to Tue 8 Dec 22:07 ET. Added today: YouTube 68 (Tue 8 Dec 11:52 ET), TikTok 73 (Wed 9 Dec 22:07 ET), YouTube 69 (Wed 9 Dec 20:37 ET, holiday title instead of Black Friday). Buffer queue full (10/10) through 9 Dec. YouTube limit is counted per UTC day: keep max 2 per UTC day. Never-posted left after queue: TikTok 0 (all queued), YouTube 4 (70-73). Next TikTok run: 9 Dec has 1 slot left -> start REPOSTS (Day10+ clips, oldest posted first, not posted in last 14 days). No new clips are produced. Instagram disconnected. Repo must stay PUBLIC.",
   "queued_in_buffer": {
-    "2026-12-06": {
-      "tiktok": [
-        68,
-        69
-      ],
-      "youtube": [
-        64,
-        63
-      ]
-    },
     "2026-12-07": {
       "tiktok": [
         70,
@@ -135,13 +128,23 @@
     },
     "2026-12-08": {
       "tiktok": [
-        72
+        72,
+        69
       ],
       "youtube": [
-        67
+        67,
+        68
+      ]
+    },
+    "2026-12-09": {
+      "tiktok": [
+        73
+      ],
+      "youtube": [
+        69
       ]
     }
   },
   "reposts": [],
-  "last_posting_run": "2026-12-06"
+  "last_posting_run": "2026-12-07"
 }
