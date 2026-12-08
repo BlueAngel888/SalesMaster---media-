@@ -94,7 +94,9 @@
       65,
       66,
       67,
-      68
+      68,
+      70,
+      71
     ],
     "youtube": [
       50,
@@ -111,21 +113,13 @@
       61,
       62,
       63,
-      64
+      64,
+      65,
+      66
     ]
   },
-  "posting_note": "7 Dec 2026: cap 2 posts/platform/day. Sent: TikTok 50-68; YouTube 50-64. TikTok clip 69 failed on 6 Dec (Buffer 'unknown error'); the same post was rescheduled to Tue 8 Dec 22:07 ET. Added today: YouTube 68 (Tue 8 Dec 11:52 ET), TikTok 73 (Wed 9 Dec 22:07 ET), YouTube 69 (Wed 9 Dec 20:37 ET, holiday title instead of Black Friday). Buffer queue full (10/10) through 9 Dec. YouTube limit is counted per UTC day: keep max 2 per UTC day. Never-posted left after queue: TikTok 0 (all queued), YouTube 4 (70-73). Next TikTok run: 9 Dec has 1 slot left -> start REPOSTS (Day10+ clips, oldest posted first, not posted in last 14 days). No new clips are produced. Instagram disconnected. Repo must stay PUBLIC.",
+  "posting_note": "8 Dec 2026: cap 2 posts/platform/day (YouTube counted per UTC day). Sent: TikTok 50-68,70,71; YouTube 50-66. Queued: TikTok 72 (8 Dec 06:07), 69 (8 Dec 22:07, retry after 6 Dec error), 30 REPOST (9 Dec 06:07), 73 (9 Dec 22:07), 31 REPOST (10 Dec 13:07); YouTube 67,68 (8 Dec), 70 (9 Dec 12:07), 69 (9 Dec 20:37), 71 (10 Dec 14:07). Buffer queue full (10/10). Never-posted left after queue: TikTok 0, YouTube 2 (72,73). TikTok reposts continue in order: next 32, 33, 34... (Day10+, oldest posted first, skip if posted <14 days). No new clips are produced. Instagram disconnected. Repo must stay PUBLIC.",
   "queued_in_buffer": {
-    "2026-12-07": {
-      "tiktok": [
-        70,
-        71
-      ],
-      "youtube": [
-        65,
-        66
-      ]
-    },
     "2026-12-08": {
       "tiktok": [
         72,
@@ -138,13 +132,40 @@
     },
     "2026-12-09": {
       "tiktok": [
+        30,
         73
       ],
       "youtube": [
+        70,
         69
+      ]
+    },
+    "2026-12-10": {
+      "tiktok": [
+        31
+      ],
+      "youtube": [
+        71
       ]
     }
   },
-  "reposts": [],
-  "last_posting_run": "2026-12-07"
+  "reposts": [
+    {
+      "clip": 30,
+      "file": "Day10_clip30_doityourself.mp4",
+      "platform": "tiktok",
+      "scheduled_et": "2026-12-09 06:07",
+      "first_posted": "2026-11-14",
+      "added": "2026-12-08"
+    },
+    {
+      "clip": 31,
+      "file": "Day10_clip31_sevenhours.mp4",
+      "platform": "tiktok",
+      "scheduled_et": "2026-12-10 13:07",
+      "first_posted": "2026-11-14",
+      "added": "2026-12-08"
+    }
+  ],
+  "last_posting_run": "2026-12-08"
 }
