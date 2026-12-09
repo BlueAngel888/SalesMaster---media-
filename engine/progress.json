@@ -70,9 +70,9 @@
   "bg_day04_generated": true,
   "notes": "Clips 1-9 done by hand (days 1-3) + Dialog_test_offerloop. Automation starts at Day 4, clip 10.",
   "last_run": {
-    "date": "2026-12-01",
-    "covers_date": "2026-12-01",
-    "result": "posting-only run: Buffer OK (salesmaster898). Queue already 10/10 (TikTok 60,58,59,61,62; YouTube 55,57,54,60,58 through 3 Dec), nothing added. No new sends since last run. Remaining never-posted: TikTok 63-73 (11), YouTube 59,61-73 (14). Instagram still disconnected (old Instagram error posts from 15 Nov + YouTube clip54 error from 30 Nov still in Buffer)."
+    "date": "2026-12-09",
+    "covers_date": "2026-12-09",
+    "result": "posting-only run: Buffer OK (salesmaster898). Rescheduled YouTube 68 (errored post) to 11 Dec. upload_asset blocked by connector permissions, 3 planned posts not added."
   },
   "posted_clips": {
     "tiktok": [
@@ -95,8 +95,10 @@
       66,
       67,
       68,
+      69,
       70,
-      71
+      71,
+      72
     ],
     "youtube": [
       50,
@@ -115,21 +117,12 @@
       63,
       64,
       65,
-      66
+      66,
+      67
     ]
   },
-  "posting_note": "8 Dec 2026: cap 2 posts/platform/day (YouTube counted per UTC day). Sent: TikTok 50-68,70,71; YouTube 50-66. Queued: TikTok 72 (8 Dec 06:07), 69 (8 Dec 22:07, retry after 6 Dec error), 30 REPOST (9 Dec 06:07), 73 (9 Dec 22:07), 31 REPOST (10 Dec 13:07); YouTube 67,68 (8 Dec), 70 (9 Dec 12:07), 69 (9 Dec 20:37), 71 (10 Dec 14:07). Buffer queue full (10/10). Never-posted left after queue: TikTok 0, YouTube 2 (72,73). TikTok reposts continue in order: next 32, 33, 34... (Day10+, oldest posted first, skip if posted <14 days). No new clips are produced. Instagram disconnected. Repo must stay PUBLIC.",
+  "posting_note": "9 Dec 2026: Sent: TikTok 50-73 (all), YouTube 50-67. YouTube 68 failed on 8 Dec (Buffer 'daily posting limit', even at 2/day) -> same Buffer post rescheduled to 11 Dec 11:07 ET. Queued: TikTok 30 REPOST (9 Dec 06:07), 73 (9 Dec 22:07), 31 REPOST (10 Dec 13:07); YouTube 70 (9 Dec 12:07), 69 (9 Dec 20:37), 71 (10 Dec 14:07), 68 (11 Dec 11:07). 7/10 in queue. BLOCKED: Buffer upload_asset refuses ('connector requires additional permissions') so no new posts can be created until the owner reconnects the Buffer connector. Not added this run: YouTube 73 (planned 11 Dec 12:52), TikTok reposts 32 (11 Dec 18:07) and 33 (11 Dec 22:07). Never-posted left: TikTok 0, YouTube 72,73 (+68 queued). TikTok reposts continue: next 32, 33, 34... No new clips are produced. Instagram disconnected. Repo must stay PUBLIC.",
   "queued_in_buffer": {
-    "2026-12-08": {
-      "tiktok": [
-        72,
-        69
-      ],
-      "youtube": [
-        67,
-        68
-      ]
-    },
     "2026-12-09": {
       "tiktok": [
         30,
@@ -146,6 +139,11 @@
       ],
       "youtube": [
         71
+      ]
+    },
+    "2026-12-11": {
+      "youtube": [
+        68
       ]
     }
   },
@@ -167,5 +165,5 @@
       "added": "2026-12-08"
     }
   ],
-  "last_posting_run": "2026-12-08"
+  "last_posting_run": "2026-12-09"
 }
