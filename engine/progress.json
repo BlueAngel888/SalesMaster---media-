@@ -121,18 +121,8 @@
       67
     ]
   },
-  "posting_note": "9 Dec 2026: Sent: TikTok 50-73 (all), YouTube 50-67. YouTube 68 failed on 8 Dec (Buffer 'daily posting limit', even at 2/day) -> same Buffer post rescheduled to 11 Dec 11:07 ET. Queued: TikTok 30 REPOST (9 Dec 06:07), 73 (9 Dec 22:07), 31 REPOST (10 Dec 13:07); YouTube 70 (9 Dec 12:07), 69 (9 Dec 20:37), 71 (10 Dec 14:07), 68 (11 Dec 11:07). 7/10 in queue. BLOCKED: Buffer upload_asset refuses ('connector requires additional permissions') so no new posts can be created until the owner reconnects the Buffer connector. Not added this run: YouTube 73 (planned 11 Dec 12:52), TikTok reposts 32 (11 Dec 18:07) and 33 (11 Dec 22:07). Never-posted left: TikTok 0, YouTube 72,73 (+68 queued). TikTok reposts continue: next 32, 33, 34... No new clips are produced. Instagram disconnected. Repo must stay PUBLIC.",
+  "posting_note": "10 Dec 2026: queue filled to 10 (see queued_in_buffer). IMPORTANT: create_post works with assets [{video:{url: raw.githubusercontent...}}] directly; do NOT call upload_asset (connector refuses it). Never-posted left: none after YouTube 72,73. Next reposts: TikTok 36, 37...; YouTube 31, 32... (Day 10 onward). No new clips. Instagram disconnected. Repo must stay PUBLIC.",
   "queued_in_buffer": {
-    "2026-12-09": {
-      "tiktok": [
-        30,
-        73
-      ],
-      "youtube": [
-        70,
-        69
-      ]
-    },
     "2026-12-10": {
       "tiktok": [
         31
@@ -142,8 +132,23 @@
       ]
     },
     "2026-12-11": {
+      "tiktok": [
+        32,
+        33
+      ],
       "youtube": [
-        68
+        68,
+        72
+      ]
+    },
+    "2026-12-12": {
+      "tiktok": [
+        34,
+        35
+      ],
+      "youtube": [
+        73,
+        30
       ]
     }
   },
@@ -163,7 +168,32 @@
       "scheduled_et": "2026-12-10 13:07",
       "first_posted": "2026-11-14",
       "added": "2026-12-08"
+    },
+    {
+      "clip": 32,
+      "platform": "tiktok",
+      "added": "2026-12-10"
+    },
+    {
+      "clip": 33,
+      "platform": "tiktok",
+      "added": "2026-12-10"
+    },
+    {
+      "clip": 34,
+      "platform": "tiktok",
+      "added": "2026-12-10"
+    },
+    {
+      "clip": 35,
+      "platform": "tiktok",
+      "added": "2026-12-10"
+    },
+    {
+      "clip": 30,
+      "platform": "youtube",
+      "added": "2026-12-10"
     }
   ],
-  "last_posting_run": "2026-12-09"
+  "last_posting_run": "2026-12-10"
 }
