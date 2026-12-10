@@ -70,9 +70,9 @@
   "bg_day04_generated": true,
   "notes": "Clips 1-9 done by hand (days 1-3) + Dialog_test_offerloop. Automation starts at Day 4, clip 10.",
   "last_run": {
-    "date": "2026-12-09",
-    "covers_date": "2026-12-09",
-    "result": "posting-only run: Buffer OK (salesmaster898). Rescheduled YouTube 68 (errored post) to 11 Dec. upload_asset blocked by connector permissions, 3 planned posts not added."
+    "date": "2026-12-10",
+    "covers_date": "2026-12-10",
+    "result": "posting-only run 10 Dec 04:37 UTC: STOPPED - Buffer connector logged into wrong account (baliinvestrealestate@gmail.com), not salesmaster898. Nothing added; queue unchanged."
   },
   "posted_clips": {
     "tiktok": [
