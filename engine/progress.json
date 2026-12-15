@@ -70,9 +70,9 @@
   "bg_day04_generated": true,
   "notes": "Clips 1-9 done by hand (days 1-3) + Dialog_test_offerloop. Automation starts at Day 4, clip 10.",
   "last_run": {
-    "date": "2026-12-14",
-    "covers_date": "2026-12-14",
-    "result": "posting-only run 14 Dec 04:37 UTC: STOPPED - Buffer connector still logged into wrong account (baliinvestrealestate@gmail.com, org 6af3b4206c40295695638f74), not salesmaster898. Nothing added; queue unchanged (4th run in a row)."
+    "date": "2026-12-15",
+    "covers_date": "2026-12-15",
+    "result": "posting-only run 15 Dec 04:37 UTC: STOPPED - Buffer connector still logged into wrong account (baliinvestrealestate@gmail.com, org 6af3b4206c40295695638f74), not salesmaster898. Nothing added; queue unchanged (5th run in a row)."
   },
   "posted_clips": {
     "tiktok": [
