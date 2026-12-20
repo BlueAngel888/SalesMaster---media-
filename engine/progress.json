@@ -195,5 +195,8 @@
       "added": "2026-12-10"
     }
   ],
-  "last_posting_run": "2026-12-20: STOPPED - Buffer connector logged in as contact@legalasistant.com (not salesmaster898@gmail.com). Nothing queued."
+  "last_posting_run": {
+    "date": "2026-12-20",
+    "result": "stopped: Buffer connected to contact@legalasistant.com (org 6af875b7bfa2116d7ef3c839), not salesmaster898@gmail.com. Nothing scheduled (3rd day in a row)."
+  }
 }
