@@ -195,8 +195,5 @@
       "added": "2026-12-10"
     }
   ],
-  "last_posting_run": {
-    "date": "2026-12-21",
-    "result": "stopped: Buffer connected to contact@legalasistant.com (org 6af875b7bfa2116d7ef3c839), not salesmaster898@gmail.com. Nothing scheduled (4th day in a row)."
-  }
+  "last_posting_run": "2026-12-22: STOPPED - Buffer connector on wrong account (contact@legalasistant.com), nothing scheduled"
 }
